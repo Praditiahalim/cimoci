@@ -1,0 +1,10 @@
+{
+  "max_cards_per_request": 50,
+  "delay_between_requests": 1,
+  "maintenance_mode": false,
+  "announcement": "🤖 Card Generator Bot - Support all custom formats!",
+  "rate_limit_per_minute": 10,
+  "admin_ids": [
+    "YOUR_ADMIN_ID_HERE"
+  ]
+}

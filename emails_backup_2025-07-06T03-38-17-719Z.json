@@ -1,0 +1,21 @@
+{
+  "emails": [
+    {
+      "email": "jamalandan@prabola.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImphbWFsYW5kYW5AcHJhYm9sYS5jb20iLCJpYXQiOjE3NTE3NTExMjgsImV4cCI6MTc1NDM0MzEyOH0.67Ps3fHzkBOEl570e4ukpChBXtbT4iKFEUE35UL953A",
+      "createdAt": "2025-07-05T21:32:08.029Z",
+      "createdBy": 6312194526
+    }
+  ],
+  "lastCheckTime": "2025-07-06T03:37:30.879Z",
+  "sentEmails": [
+    "Tidak_diketahui_noreply_sendtestemail_com_SendTestEmail_com___Testing_Email_ID__335e7a6a11ff629a698f7f7498474548_2025_07_05T21_33_41_000Z",
+    "Tidak_diketahui_noreply_sendtestemail_com_SendTestEmail_com___Testing_Email_ID__45ad3896c5e790958416cbade9b0c1c7_2025_07_05T21_35_55_000Z",
+    "Tidak_diketahui_noreply_sendtestemail_com_SendTestEmail_com___Testing_Email_ID__27619642861470cf141f2a05a2ec8ae5_2025_07_05T21_41_04_000Z",
+    "Tidak_diketahui_noreply_sendtestemail_com_SendTestEmail_com___Testing_Email_ID__6778ee565d1b4760f3cb908a11434ab6_2025_07_05T21_42_00_000Z",
+    "Tidak_diketahui_noreply_sendtestemail_com_SendTestEmail_com___Testing_Email_ID__c8894242fdf95b684a94421dd71ff86f_2025_07_05T21_44_38_000Z",
+    "Tidak_diketahui_noreply_sendtestemail_com_SendTestEmail_com___Testing_Email_ID__58f4b1be80da6293fb658f9feea4b10d_2025_07_05T21_46_00_000Z"
+  ],
+  "monitoringIntervalSeconds": 5,
+  "savedAt": "2025-07-06T03:37:30.879Z"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "PxyBTuZWnV",
+    "title": "Netflix Private 1 Profil",
+    "categories": [
+      "premium"
+    ],
+    "price": 15000,
+    "stock": 7,
+    "sold": 3,
+    "promoPct": 20,
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "highlight": [
+      "Private",
+      "Garansi 7 hari"
+    ],
+    "published": true,
+    "archived": false,
+    "sortIndex": 0,
+    "createdAt": 1754859218676
+  },
+  {
+    "id": "gYiYCMlFe2",
+    "title": "Spotify Premium",
+    "categories": [
+      "premium"
+    ],
+    "price": 12000,
+    "stock": 20,
+    "sold": 0,
+    "promoPct": 0,
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "highlight": [
+      "All device"
+    ],
+    "published": true,
+    "archived": false,
+    "sortIndex": 1,
+    "createdAt": 1754859218676
+  },
+  {
+    "id": "iWU0LJUV5A",
+    "title": "MLBB Starlight",
+    "categories": [
+      "topup"
+    ],
+    "price": 75000,
+    "stock": 5,
+    "sold": 0,
+    "promoPct": 10,
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "highlight": [
+      "Proses cepat"
+    ],
+    "published": true,
+    "archived": false,
+    "sortIndex": 2,
+    "createdAt": 1754859218676
+  },
+  {
+    "id": "SUKxNAA0Zx",
+    "title": "judul",
+    "categories": [
+      "kategori1",
+      "kategori2"
+    ],
+    "price": 2000,
+    "stock": null,
+    "sold": 0,
+    "promoPct": null,
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "highlight": [
+      "highlight1",
+      "highlight2"
+    ],
+    "published": true,
+    "archived": false,
+    "sortIndex": 3,
+    "createdAt": 1754863362319,
+    "templateDelivery": "Produk: {{title}}\n{{account}}\n\nRules:\n- Garansi 7 hari.\n- Jangan sebar data akun."
+  }
+]

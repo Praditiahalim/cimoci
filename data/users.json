@@ -1,0 +1,20 @@
+[
+  {
+    "userId": "8396436442",
+    "username": "vienzeadmin",
+    "orders": [
+      "gEGs-g3qMy"
+    ],
+    "createdAt": 1754860402492,
+    "totalSpent": 12000
+  },
+  {
+    "userId": "6312194526",
+    "username": "pixelme11",
+    "orders": [
+      "ysH48d3F5p"
+    ],
+    "createdAt": 1754862443389,
+    "totalSpent": 12000
+  }
+]

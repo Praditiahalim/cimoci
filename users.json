@@ -1,0 +1,17 @@
+{
+  "users": [
+    6312194526
+  ],
+  "updatedAt": "2025-07-22T17:14:30.559Z",
+  "6312194526": {
+    "username": "pixelme11",
+    "dailyLimit": 10,
+    "emailsCreatedToday": 0,
+    "isBanned": false,
+    "notificationsEnabled": true,
+    "lastReset": "2025-07-24",
+    "totalEmailsCreated": 0,
+    "createdAt": "2025-07-24T10:30:52.777Z",
+    "monitoring": true
+  }
+}
